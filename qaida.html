@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+      <marquee class="marquee" direction="left">If you are searching a passionate teacher for your children you are at right place</marquee>
+  <nav class="navbar">
+    
+    <!-- Logo -->
+    <div class="logo">
+      <svg width="40" height="40" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="45" fill="#ffffff22"/>
+        <text x="50%" y="55%" text-anchor="middle" fill="white" font-size="35" font-family="Arial" dy=".3em">A</text>
+      </svg>
+      <span>ALNOOR</span>
+    </div>
+
+    <!-- Menu -->
+     <div class="menu-toggle" id="menu-toggle">☰</div>
+
+<ul class="nav-links active" id="nav-links">
+  <li><a href="index.html">Home</a></li>
+  <li><a href="about.html">About Us</a></li>
+  <li><a href="course.html">Courses</a></li>
+  <li><a href="#contact">Contact Us</a></li>
+</ul>
+<!-- Buttons -->
+    <div class="nav-buttons">
+                <a href="login.html"><button class="login">Login</button></a>
+      <a href="register.html"><button class="register">Register</button></a>
+    </div>
+
+  </nav>
+</header>
+<section class="course-detail">
+
+  <!-- HERO -->
+  <div class="course-hero">
+    <h1>Norani Qaida Course</h1>
+    <p>Start your Quran learning journey from basic Arabic letters</p>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="course-detail-container">
+
+    <!-- LEFT -->
+    <div class="course-info">
+
+      <img src="card4.jpg" alt="Norani Qaida">
+
+      <h2>Course Overview</h2>
+      <p>
+        This course is designed for beginners to learn Arabic letters, pronunciation 
+        and basic reading skills of the Holy Quran in an easy and structured way.
+      </p>
+
+      <h3>What You Will Learn</h3>
+      <ul>
+        <li>✔ Arabic Alphabet Recognition</li>
+        <li>✔ Basic Pronunciation Rules</li>
+        <li>✔ Joining Letters to form words</li>
+        <li>✔ Reading simple Quran words</li>
+      </ul>
+
+      <h3>Course Features</h3>
+      <ul>
+        <li>✔ Beginner Friendly</li>
+        <li>✔ One-on-One Classes</li>
+        <li>✔ Step by Step Learning</li>
+        <li>✔ Regular Practice</li>
+      </ul>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="course-sidebar">
+
+      <div class="course-box">
+        <h3>Course Details</h3>
+        <p><strong>Duration:</strong> 2 Months</p>
+        <p><strong>Level:</strong> Beginner</p>
+        <p><strong>Classes:</strong> 5 Days / Week</p>
+        <p><strong>Mode:</strong> Online Classes</p>
+        <p><strong>Contact:</strong>If you wants to enroll</p>
+        <button class="enroll-btn">03265298190</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- ABOUT -->
+    <div class="footer-col">
+      <h3>Alnoor Quran Academy</h3>
+      <p>
+        We provide quality online Quran teaching with experienced tutors.
+        Learn Quran with Tajweed from the comfort of your home.
+      </p>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-col">
+      <h4><i class='bx bx-link'></i>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="course.html">Courses</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- COURSES -->
+    <div class="footer-col">
+      <h4>Our Courses</h4>
+      <ul>
+        <li><a href="tajweed.html">Tajweed Quran</a></li>
+        <li><a href="qaida.html">Norani Qaida</a></li>
+        <li><a href="dua.html">Dua Learning</a></li>
+        <li><a href="memorize.html">Quran Memorization</a></li>
+      </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-col" id="contact">
+      <h4>Contact Us</h4>
+      <p><i class="fa fa-map-marker"></i> Pakistan</p>
+      <p><i class="fa fa-phone"></i> +92 300 1234567</p>
+      <p><i class="fa fa-envelope"></i> info@alnooracademy.com</p>
+
+      <!-- SOCIAL ICONS -->
+      <div class="social-icons">
+        <a href="#"><i class="fa fa-facebook"></i></a>
+        <a href="#"><i class="fa fa-whatsapp"></i></a>
+        <a href="#"><i class="fa fa-instagram"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom">
+    <p>© 2026 Alnoor Quran Academy | All Rights Reserved</p>
+  </div>
+
+</footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const menuToggle = document.getElementById("menu-toggle");
+  const navLinks = document.getElementById("nav-links");
+
+  if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("show");
+    });
+  }
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
